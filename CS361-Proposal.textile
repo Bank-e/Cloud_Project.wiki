@@ -137,12 +137,12 @@ _*Well-Architected Analysis:*_
 
 6. Sustainability
 จุดแข็ง:
-ใช้ AWS ที่มี data center พลังงานหมุนเวียน → carbon footprint ต่ำกว่าติดตั้ง on-premise
-ใช้ serverless (Lambda, DynamoDB) ลดการใช้ทรัพยากรเกินจำเป็น
+* ใช้ AWS ที่มี data center พลังงานหมุนเวียน → carbon footprint ต่ำกว่าติดตั้ง on-premise
+* ใช้ serverless (Lambda, DynamoDB) ลดการใช้ทรัพยากรเกินจำเป็น
 
 จุดอ่อน:
-ถ้าไม่ monitor workload → อาจ over-provision ทำให้ใช้พลังงานเกินจริง
-UI/UX ที่ออกแบบไม่ดี (เช่นโหลด asset ใหญ่เกิน) → สิ้นเปลือง energy ของ client device
+* ถ้าไม่ monitor workload → อาจ over-provision ทำให้ใช้พลังงานเกินจริง
+* UI/UX ที่ออกแบบไม่ดี (เช่นโหลด asset ใหญ่เกิน) → สิ้นเปลือง energy ของ client device
 
 ***
 
