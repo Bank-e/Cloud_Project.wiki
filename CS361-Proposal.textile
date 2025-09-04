@@ -135,6 +135,15 @@ _*Well-Architected Analysis:*_
 * การจัดการ Lambda Cost: หากมีการรัน Lambda Function ที่มี Memory หรือ Duration สูงเกินไป อาจทำให้ค่าใช้จ่ายสูงขึ้นโดยไม่จำเป็น.
 * RDS Instance Cost: RDS มีค่าใช้จ่ายต่อชั่วโมงที่คงที่ ซึ่งหากไม่ได้ใช้ตลอดเวลา อาจทำให้ต้นทุนสูงกว่าการใช้ DynamoDB ที่เป็น Pay-per-Request. การเลือกใช้ประเภทของ Instance ใน RDS ที่เหมาะสมจึงเป็นสิ่งสำคัญ.
 
+6. Sustainability
+จุดแข็ง:
+ใช้ AWS ที่มี data center พลังงานหมุนเวียน → carbon footprint ต่ำกว่าติดตั้ง on-premise
+ใช้ serverless (Lambda, DynamoDB) ลดการใช้ทรัพยากรเกินจำเป็น
+
+จุดอ่อน:
+ถ้าไม่ monitor workload → อาจ over-provision ทำให้ใช้พลังงานเกินจริง
+UI/UX ที่ออกแบบไม่ดี (เช่นโหลด asset ใหญ่เกิน) → สิ้นเปลือง energy ของ client device
+
 ***
 
 Development/Improvement Plan: 
