@@ -65,7 +65,7 @@ _*Problem Statement:*_
 ***
 
 _*Initial Architecture Diagram:*_
-!https://media.discordapp.net/attachments/1408770340225548348/1409092886980464661/aAAAAAASUVORK5CYII.png?ex=68ac1f83&is=68aace03&hm=ba999c5cae7a6bb22396e8494170d5b3d327f950f8a9e9828264dedd8a5fe118&=&format=webp&quality=lossless&width=1123&height=719(Architecture Diagram)!
+<img width="1123" height="719" alt="image" src="https://github.com/user-attachments/assets/b9cc6621-6a55-4215-a240-3e6c815fe5b5" />
 
 ***
 
