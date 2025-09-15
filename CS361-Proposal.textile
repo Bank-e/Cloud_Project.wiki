@@ -130,17 +130,15 @@ _*Well-Architected Analysis:*_
 
 Development/Improvement Plan: 
 * Checkpoint #1 (Prototype):
-- ระบบจองคิวลูกค้า + POS เบื้องต้น
-- บันทึกข้อมูลแมวและสุขภาพ
+- Prototype การออกแบบของระบบจองคิวลูกค้า,สมาชิก,POS
+- Userflow ของระบบจองคิวลูกค้า,สมาชิก,POS
 
-* Checkpoint #2 (MVP):
-- Dashboard สำหรับเจ้าของร้าน
-- ระบบสมาชิก + การแจ้งเตือนสุขภาพแมว
-- ระบบสต็อกสินค้า
+* Checkpoint #2:
+- ระบบจองคิวลูกค้า
+- ระบบสมาชิก
 
-* Final (Full System):
-- การเงิน/บัญชีครบวงจร
-- ระบบพนักงาน + ตารางเวร
+* Final:
+- ระบบ POS
 
 ***
 
