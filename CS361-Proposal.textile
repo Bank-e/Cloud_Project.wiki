@@ -139,13 +139,14 @@ Development/Improvement Plan:
 
 * Final:
 - ระบบ POS
+- เอกสารอธิบายการติดตั้ง (Installation Guide)
 
 ***
 
 _*Success Criteria:*_
 1. การออกแบบระบบ (System Design)
-- มี ER-Diagram, Use Case Diagram, และ Flow ของระบบครบถ้วน
-- อธิบายความสัมพันธ์ของโมดูลหลัก (เช่น Booking, Order, Inventory, Cat Management) ได้อย่างชัดเจน
+- มี Userflow, และ Flow ของระบบครบถ้วน
+- อธิบายความสัมพันธ์ของโมดูลหลัก (เช่น Booking, Order, Inventory) ได้อย่างชัดเจน
 
 2. การพัฒนาและเขียนโค้ด (Development)
 - ระบบ Frontend และ Backend พัฒนาเสร็จตาม Requirement ที่กำหนด
