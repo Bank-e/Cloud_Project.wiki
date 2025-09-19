@@ -22,7 +22,7 @@
 ***
 
 _*Initial Architecture Diagram:*_
-<img width="1123" height="719" alt="image" src="https://github.com/user-attachments/assets/b9cc6621-6a55-4215-a240-3e6c815fe5b5" />
+<img width="1123" height="719" alt="image" src="" />
 
 ***
 
