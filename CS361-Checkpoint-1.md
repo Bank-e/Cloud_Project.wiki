@@ -28,4 +28,7 @@ _*Initial Architecture Diagram:*_
 
 _*ภาพแสดงความคืบหน้าในการทํางานจาก Github Repo Project*_
 <img width="1123" height="719" alt="image" src="" />
+
 ***
+
+_*S – Situation (สถานการณ์)*_
