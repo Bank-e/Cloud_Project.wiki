@@ -82,35 +82,35 @@ _*ภาพแสดงความคืบหน้าในการทํา
 
 _(a) Reservation System_
 
-Table: Reservations
+**Table**: Reservations
 
-Partition Key: ReservationID (UUID)
+**Partition Key**: ReservationID (UUID)
 
-Attributes: CustomerID, DateTime, ServiceType, Status
+**Attributes**: CustomerID, DateTime, ServiceType, Status
 
-GSIs: CustomerID-DateTime สำหรับค้นหาการจองตามลูกค้า
+**GSIs**: CustomerID-DateTime สำหรับค้นหาการจองตามลูกค้า
 
 
 _(b) POS System_
 
-Table: Sales
+**Table**: Sales
 
-Partition Key: SaleID
+**Partition Key**: SaleID
 
-Attributes: ProductID, Quantity, Price, DateTime, PaymentMethod
+**Attributes**: ProductID, Quantity, Price, DateTime, PaymentMethod
 
-GSI: DateTime เพื่อรายงานยอดขายตามช่วงเวลา
+**GSI**: DateTime เพื่อรายงานยอดขายตามช่วงเวลา
 
 
 _(c) Membership System_
 
-Table: Members
+**Table**: Members
 
-Partition Key: MemberID
+**Partition Key**: MemberID
 
-Attributes: Name, Email, Phone, Points
+**Attributes**: Name, Email, Phone, Points
 
-GSI: Email สำหรับค้นหาสมาชิกด้วยอีเมล
+**GSI**: Email สำหรับค้นหาสมาชิกด้วยอีเมล
 
 
  **3. เชื่อมโยง UI & Database**
