@@ -82,13 +82,13 @@ _*ภาพแสดงความคืบหน้าในการทํา
 
 _(a) Reservation System_
 
-**Table**: Reservations
+> **Table**: Reservations
 
-**Partition Key**: ReservationID (UUID)
+> **Partition Key**: ReservationID (UUID)
 
-**Attributes**: CustomerID, DateTime, ServiceType, Status
+> **Attributes**: CustomerID, DateTime, ServiceType, Status
 
-**GSIs**: CustomerID-DateTime สำหรับค้นหาการจองตามลูกค้า
+> **GSIs**: CustomerID-DateTime สำหรับค้นหาการจองตามลูกค้า
 
 
 _(b) POS System_
