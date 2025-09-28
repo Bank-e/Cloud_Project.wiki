@@ -31,7 +31,9 @@ _*ภาพแสดงความคืบหน้าในการทํา
 <img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/progress%201.3.jpg?raw=true" />
 
 ซึ่ง Task ทั้งหมดมี 44 tasks ที่ต้องทำ
+
 > **สำเร็จแล้ว**: 20 tasks (คิดเป็น 45% ในขณะนี้)
+
 > **ต้องทำอีก**: 24 tasks
 
 ***
