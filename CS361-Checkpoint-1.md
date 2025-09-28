@@ -27,7 +27,8 @@ _*Initial Architecture Diagram:*_
 ***
 
 _*ภาพแสดงความคืบหน้าในการทํางานจาก Github Repo Project*_
-<img width="1123" height="719" alt="image" src="" />
+<img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/progress%201.1.jpg?raw=true" />
+<img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/progress%201.3.jpg?raw=true" />
 
 ***
 
