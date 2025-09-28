@@ -22,7 +22,7 @@
 ***
 
 _*Initial Architecture Diagram:*_
-<img width="1123" height="719" alt="image" src="" />
+<img width="1123" height="719" alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.1.jpg?raw=true" />
 
 ***
 
