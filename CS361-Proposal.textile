@@ -50,7 +50,7 @@ _*Problem Statement:*_
 ***
 
 _*Initial Architecture Diagram:*_
-!url(https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.1.jpg?raw=true)!
+<img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.1.jpg?raw=true" />
 
 ***
 
