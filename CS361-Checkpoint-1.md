@@ -36,9 +36,9 @@ _*ภาพแสดงความคืบหน้าในการทํา
 - 🟧 Backend
 - 🌸 Database
 
-**ซึ่ง Task ทั้งหมดมี 44 tasks ที่ต้องทำ**
+**ซึ่ง Task ทั้งหมดมี 46 tasks ที่ต้องทำ**
 
-> **สำเร็จแล้ว**: 20 tasks (คิดเป็น 45% ในขณะนี้)
+> **สำเร็จแล้ว**: 22 tasks (คิดเป็น 48.89% ในขณะนี้)
 
 > **ต้องทำอีก**: 24 tasks
 
@@ -103,7 +103,6 @@ _(a) Product_
 
 > **GSIs**: Category-Name สำหรับการหาสินค้าจากชื่อและหมวดหมู่
 
-
 _(b) Reservations_
 
 > **Table**: Reservations
@@ -113,7 +112,6 @@ _(b) Reservations_
 > **Attributes**: CustomerID, Name, Date, Time, NumberOfGuests
 
 > **GSI**: Date-Time ใช้ตรวจสอบการจองทั้งหมดในวันนั้น + ตามช่วงเวลา
-
 
 _(c) Customers_
 
