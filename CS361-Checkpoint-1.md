@@ -93,38 +93,67 @@ _*ภาพแสดงความคืบหน้าในการทํา
 ออกแบบ Table สำหรับแต่ละระบบ (Key Design เพื่อรองรับ Query ได้เร็ว):
 
 
-_(a) Reservation System_
+_(a) Product_
+
+> **Table**: Products
+
+> **Partition Key**: ProductID
+
+> **Attributes**: Category, Name, Price, Stock
+
+> **GSIs**: Category-Name สำหรับการหาสินค้าจากชื่อและหมวดหมู่
+
+
+_(b) Reservations_
 
 > **Table**: Reservations
 
-> **Partition Key**: ReservationID (UUID)
+> **Partition Key**: ReservationID
 
-> **Attributes**: CustomerID, DateTime, ServiceType, Status
+> **Attributes**: CustomerID, Name, Date, Time, NumberOfGuests
 
-> **GSIs**: CustomerID-DateTime สำหรับค้นหาการจองตามลูกค้า
+> **GSI**: Date-Time ใช้ตรวจสอบการจองทั้งหมดในวันนั้น + ตามช่วงเวลา
 
 
-_(b) POS System_
+_(c) Customers_
+
+> **Table**: Customers
+
+> **Partition Key**: CustomerID
+
+> **Attributes**: Name, PasswordHash, Phone, Email, Points, CreatedAt
+
+> **GSI**: Email สำหรับค้นหาสมาชิกด้วยอีเมล
+
+_(d) RewardsPromotions_
+
+> **Table**: RewardsPromotions
+
+> **Partition Key**: Code
+
+> **Attributes**: Discount, Description, StartDate, EndDate, MinPoint
+
+> **GSI**: MinPoint ใช้หาของรางวัล/โปรโมชั่นที่สมาชิกสามารถแลกได้ตามจำนวนแต้มขั้นต่ำ
+
+_(e) Sales_
 
 > **Table**: Sales
 
 > **Partition Key**: SaleID
 
-> **Attributes**: ProductID, Quantity, Price, DateTime, PaymentMethod
+> **Attributes**: Date, ItemCount, CustomerCount, PaymentType, TotalAmount
 
-> **GSI**: DateTime เพื่อรายงานยอดขายตามช่วงเวลา
+> **GSI**: Date เพื่อรายงานยอดขายตามช่วงเวลา
 
+_(e) Order_
 
-_(c) Membership System_
+> **Table**: Order
 
-> **Table**: Members
+> **Partition Key**: OrderID
 
-> **Partition Key**: MemberID
+> **Attributes**: CustomerID, ProductID, QTY_Product
 
-> **Attributes**: Name, Email, Phone, Points
-
-> **GSI**: Email สำหรับค้นหาสมาชิกด้วยอีเมล
-
+> **GSI**: CustomerID-OrderID ใช้หาการสั่งซื้อทั้งหมดของลูกค้าคนหนึ่ง 
 
  **3. เชื่อมโยง UI & Database**
 
