@@ -109,7 +109,7 @@ _(b) Reservations_
 
 > **Partition Key**: ReservationID
 
-> **Attributes**: CustomerID, Name, Date, Time, NumberOfGuests
+> **Attributes**: CustomerID, Name, Date, Time, NumberOfGuests, Status
 
 > **GSI**: Date-Time ใช้ตรวจสอบการจองทั้งหมดในวันนั้น + ตามช่วงเวลา
 
