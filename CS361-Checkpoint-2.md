@@ -2,6 +2,11 @@
 
 ***
 
+_*Initial Architecture Diagram:*_
+<img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.2.jpg?raw=true" />
+
+***
+
 ### _*S – Situation (สถานการณ์)*_
 
 ระบบยังอยู่ในช่วงต้นของการพัฒนา โดยมี 3 ระบบหลักที่ต้องพัฒนาให้เชื่อมถึงกันอย่างใช้งานได้จริง
