@@ -1,7 +1,7 @@
 **ช่วงเวลาที่ดำเนินการ :** ตั้งแต่ 27 ตุลาคม 2568 จนถึง 25 พฤศจิกายน 2568
 
 **Initial Architecture Diagram:**
-\<img alt="image" src="[https://github.com/Bank-e/Cloud\_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.3.jpg?raw=true](https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.3.jpg?raw=true)" /\>
+\<img alt="image" src="[https://github.com/Bank-e/Cloud\_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.3.jpg?raw=true] (https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.3.jpg?raw=true)" /\> 
 
 **S – Situation (สถานการณ์)**
 
