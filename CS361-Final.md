@@ -4,6 +4,7 @@ _*Initial Architecture Diagram:*_
 
 <img alt="image" src="https://github.com/Bank-e/Cloud_Project/blob/main/Wiki%20resource/Architecture%20Diagram%20V.3.jpg?raw=true" />
 
+
 **S – Situation (สถานการณ์)**
 
 หลังจาก Checkpoint 2, ระบบ **Reservation System** และ **Membership System** สามารถทำงานได้แบบ End-to-End แล้ว (Frontend ↔ API ↔ Database)
